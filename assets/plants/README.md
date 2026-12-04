@@ -4,7 +4,7 @@ Six plant source images are used, within the requested maximum of ten. The websi
 
 ## Editing
 
-Edited with the built-in ImageGen tool. Names, prices, sizes and indoor/outdoor text were removed. All six selected plants use white backgrounds. Original files in `../MGS/` remain untouched. `*-clean.png` files are the edited masters; matching JPGs are optimized web copies (maximum dimension 1000 px, JPEG quality 85).
+Edited with the built-in ImageGen tool. Names, prices, sizes and indoor/outdoor text were removed. All six selected plants use white backgrounds. Original files in `../MGS/` remain untouched. Edited PNG masters are archived outside the website in the backup folder; JPGs here are optimized web copies (maximum dimension 1000 px, JPEG quality 85).
 
 Prompt set: Remove all written text (plant name, price, size, indoor/outdoor labels), replacing text with plain opaque white background. Preserve the original plant, leaf shapes and colors, stems, pot and proportions. Center the complete plant with comfortable whitespace. No new text or graphics. The jade plant background was changed from black to white to match the collection.
 

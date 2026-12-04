@@ -21,11 +21,11 @@ For Git-based Cloudflare Pages deployments: Framework preset **None**, build com
 ## Editing content
 - `assets/app.js`: productData, serviceData, projectData and copy.
 - `assets/style.css`: shared site theme and responsive styles.
-- `assets/*.webp`: visual assets.
+- `assets/landscape/` and `assets/plants/`: selected, optimized live photos; see `assets/README.md` for the inventory.
 - `assets/content.json`: matching reference dataset for future CMS integration; current static site reads its inlined copy in app.js for reliable file-hosted deployment.
 
 ## Important before public launch
-- The company logos were provided as images, and some website photography is cropped from AI-generated mockups. Replace these with high-resolution official assets and actual project photographs.
+- The website uses supplied business logos, selected landscape photos, and six plant photos edited to remove text. Original source folders are optional; live assets are independent copies.
 - Product categories, services, mission/vision, projects, and clients are illustrative pending company approval. Do not treat sample project cards as completed work.
 - Confirm product availability and actual best sellers before making such claims.
 - Phone and email came from the supplied MGS company graphic. Confirm accuracy.
