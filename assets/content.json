@@ -1,78 +1,148 @@
 {
   "products": [
     {
-      "id": "ornamental-plants",
-      "name": "Ornamental Plants",
-      "category": "Plants & Seedlings",
-      "description": "Indoor and outdoor plant varieties for home and garden spaces.",
-      "image": "product-plants.webp",
+      "id": "philodendron-moonlight",
+      "name": "Philodendron Moonlight",
+      "category": "Foliage Plants",
+      "description": "Bright lime-green leaves with a full, layered shape.",
+      "image": "plants/moonlight.jpg",
       "featured": true
     },
     {
-      "id": "garden-soil",
-      "name": "Garden Soil & Compost",
-      "category": "Soil & Growing Media",
-      "description": "Growing media for planting and soil preparation.",
-      "image": "product-soil.webp",
+      "id": "prince-orange",
+      "name": "Philodendron Prince of Orange",
+      "category": "Foliage Plants",
+      "description": "Orange-toned new growth contrasts with mature green foliage.",
+      "image": "plants/prince-orange.jpg",
       "featured": true
     },
     {
-      "id": "fertilizers",
-      "name": "Fertilizers",
-      "category": "Fertilizers",
-      "description": "Plant nutrition and gardening essentials.",
-      "image": "product-fertilizer.webp",
+      "id": "snake-plant",
+      "name": "Snake Plant",
+      "category": "Foliage Plants",
+      "description": "Upright, patterned leaves make a striking green accent.",
+      "image": "plants/snake-plant.jpg",
       "featured": true
     },
     {
-      "id": "pots",
-      "name": "Pots & Planters",
-      "category": "Pots & Planters",
-      "description": "Practical and decorative containers for plants.",
-      "image": "product-pots.webp",
+      "id": "jade-plant",
+      "name": "Jade Plant",
+      "category": "Succulents",
+      "description": "Thick, rounded leaves and a compact branching form.",
+      "image": "plants/jade-plant.jpg",
       "featured": true
+    },
+    {
+      "id": "money-tree",
+      "name": "Braided Money Tree",
+      "category": "Palms & Trees",
+      "description": "A braided trunk topped with a canopy of green leaves.",
+      "image": "plants/money-tree.jpg",
+      "featured": false
+    },
+    {
+      "id": "areca-palm",
+      "name": "Areca Palm",
+      "category": "Palms & Trees",
+      "description": "Feathery green fronds for a soft, tropical look.",
+      "image": "plants/areca-palm.jpg",
+      "featured": false
     }
   ],
   "services": [
     {
       "name": "Landscape Design",
       "description": "Thoughtful outdoor space planning and garden design.",
-      "image": "services-banner.webp"
+      "image": "landscape/curved-lawn.jpg"
     },
     {
       "name": "Garden Maintenance",
       "description": "Routine care and upkeep for garden spaces.",
-      "image": "project-commercial.webp"
+      "image": "landscape/open-lawn.jpg"
     },
     {
       "name": "Plant Installation",
       "description": "Planting and softscape installation for outdoor areas.",
-      "image": "story.webp"
+      "image": "landscape/entrance-planting.jpg"
     },
     {
       "name": "Garden Improvement",
       "description": "Refreshing and enhancing existing garden spaces.",
-      "image": "project-residential.webp"
+      "image": "landscape/garden-path.jpg"
     }
   ],
   "projects": [
     {
-      "name": "Residential Garden Concept",
-      "category": "Residential",
-      "description": "Illustrative portfolio layout for a residential landscape project.",
-      "image": "project-residential.webp"
+      "name": "Curved Lawn & Garden Beds",
+      "category": "Lawns",
+      "description": "A flowing lawn bordered by layered planting and curved stepping stones.",
+      "image": "landscape/curved-lawn.jpg"
     },
     {
-      "name": "Commercial Outdoor Concept",
-      "category": "Commercial",
-      "description": "Illustrative portfolio layout for a commercial outdoor space.",
-      "image": "project-commercial.webp"
+      "name": "Sculpted Garden & Stone Borders",
+      "category": "Planting",
+      "description": "Shaped shrubs, white pebble borders, and a welcoming garden entrance.",
+      "image": "landscape/sculpted-garden.jpg"
     },
     {
-      "name": "Institutional Landscape Concept",
-      "category": "Institutional",
-      "description": "Illustrative portfolio layout for an institutional garden.",
-      "image": "project-institutional.webp"
+      "name": "Pebble & Stepping-Stone Walkway",
+      "category": "Pathways",
+      "description": "A narrow outdoor passage finished with stepping stones and contrasting pebbles.",
+      "image": "landscape/pebble-walkway.jpg"
+    },
+    {
+      "name": "Residential Front Garden",
+      "category": "Planting",
+      "description": "A planted frontage with a balanced mix of greenery and open lawn.",
+      "image": "landscape/residential-front-garden.jpg"
+    },
+    {
+      "name": "Courtyard Garden",
+      "category": "Planting",
+      "description": "A compact garden with shaped planting, stones, and a small lawn.",
+      "image": "landscape/courtyard-garden.jpg"
+    },
+    {
+      "name": "Grass & Paver Courtyard",
+      "category": "Pathways",
+      "description": "A geometric arrangement of grass and concrete pavers.",
+      "image": "landscape/grass-pavers.jpg"
+    },
+    {
+      "name": "Open Green Lawn",
+      "category": "Lawns",
+      "description": "An open lawn framed by planting along the garden boundary.",
+      "image": "landscape/open-lawn.jpg"
+    },
+    {
+      "name": "Boundary Planting",
+      "category": "Planting",
+      "description": "Layered shrubs and decorative stone edging along a property boundary.",
+      "image": "landscape/boundary-planting.jpg"
+    },
+    {
+      "name": "Entrance Landscape",
+      "category": "Planting",
+      "description": "A landscaped entrance with layered greenery, palms, and a stepped garden approach.",
+      "image": "landscape/entrance-landscape.jpg"
+    },
+    {
+      "name": "Flower & Foliage Bed",
+      "category": "Planting",
+      "description": "Flowering plants and contrasting foliage edged with white stones.",
+      "image": "landscape/flower-bed.jpg"
+    },
+    {
+      "name": "Side Garden Path",
+      "category": "Pathways",
+      "description": "Stepping stones set among lawn, shrubs, and a pebble-lined planting bed.",
+      "image": "landscape/side-garden.jpg"
+    },
+    {
+      "name": "Tree & Lawn Garden",
+      "category": "Lawns",
+      "description": "A garden arranged around a mature tree with lawn and stepping stones.",
+      "image": "landscape/tree-garden.jpg"
     }
   ]
 }
